@@ -47,10 +47,10 @@
     #if (cvd.highlights != none) [
       #pad(left: 0.5em, right: 1em)[
         - #block(breakable: false)[
-          #for highlight in cvd.highlights {
-            [- #highlight]
-          }
-        ]
+            #for highlight in cvd.highlights {
+              [- #highlight]
+            }
+          ]
       ]
     ]
   ]
@@ -83,7 +83,7 @@
               === #job.company, #job.title
             ] else [
               == #job.company \
-                === #job.title
+              === #job.title
             ],
             if old [
               #align(right)[
@@ -233,7 +233,7 @@
 ) = {
   set par(justify: true)
   set text(
-    font: "Noto Sans",
+    font: "NotoSans NF",
     size: 10pt,
     hyphenate: false,
   )
@@ -300,7 +300,7 @@
     columns: (1fr, 2fr),
     [
       #if cvdata.contact.links != none [
-      #links(cvdata.contact.links)
+        #links(cvdata.contact.links)
       ]
     ],
     [
